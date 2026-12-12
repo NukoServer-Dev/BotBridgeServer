@@ -1,0 +1,39 @@
+{
+  "name": "@botbridge/client",
+  "version": "0.1.0",
+  "description": "Discord / Fluxer adapter client and bot runtime for BotBridgeServer",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": [
+    "discord",
+    "fluxer",
+    "bridge",
+    "bot"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/ws": "^8.18.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@fluxerjs/core": "^3.5.0",
+    "discord.js": "^14.28.1",
+    "ws": "^8.23.2"
+  }
+}
