@@ -1,0 +1,2 @@
+# BotBridgeServer
+様々なsns間で同様の動作ができるBotを作成するためのやつ
